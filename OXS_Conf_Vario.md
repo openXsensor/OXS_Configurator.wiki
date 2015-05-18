@@ -2,7 +2,7 @@
 
 ## Vario settings ##
 
-One or two **[MS5611 barometric sensor](openXsensor/wiki/OXS_Build_Vario)** can be connected to OXS and provide altitude and vertical speed data.
+One or two **[MS5611 barometric sensor](https://github.com/openXsensor/openXsensor/wiki/OXS_Build_Vario)** can be connected to OXS and provide altitude and vertical speed data.
 
 ### RC remote functionalities ###
 
